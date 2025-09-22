@@ -1,0 +1,8 @@
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/Beans.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/PriceValidationClient.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/PriceValidationResponse.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/Product.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/ProductRepository.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/ProductResource.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/ProductService.java
+/home/robot/eclipse-workspace/quarkus-product-inventory/src/main/java/com/example/inventory/WebAppExceptionMapper.java
